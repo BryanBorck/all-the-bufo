@@ -121,6 +121,7 @@
 | bufo-birthday-but-not-particularly-happy.png | ![bufo-birthday-but-not-particularly-happy.png](all-the-bufo/bufo-birthday-but-not-particularly-happy.png) |
 | bufo-black-history.png | ![bufo-black-history.png](all-the-bufo/bufo-black-history.png) |
 | bufo-black-tea.png | ![bufo-black-tea.png](all-the-bufo/bufo-black-tea.png) |
+| bufo-black-widow.png | ![bufo-black-widow.png](all-the-bufo/bufo-black-widow.png) |
 | bufo-blank-stare.png | ![bufo-blank-stare.png](all-the-bufo/bufo-blank-stare.png) |
 | bufo-blank-stare_0_0.png | ![bufo-blank-stare_0_0.png](all-the-bufo/bufo-blank-stare_0_0.png) |
 | bufo-blank-stare_0_1.png | ![bufo-blank-stare_0_1.png](all-the-bufo/bufo-blank-stare_0_1.png) |
@@ -202,6 +203,7 @@
 | bufo-cant-take-it-anymore.png | ![bufo-cant-take-it-anymore.png](all-the-bufo/bufo-cant-take-it-anymore.png) |
 | bufo-cantelope.png | ![bufo-cantelope.png](all-the-bufo/bufo-cantelope.png) |
 | bufo-capri-sun.png | ![bufo-capri-sun.png](all-the-bufo/bufo-capri-sun.png) |
+| bufo-captain-america.png | ![bufo-captain-america.png](all-the-bufo/bufo-captain-america.png) |
 | bufo-captain-obvious.png | ![bufo-captain-obvious.png](all-the-bufo/bufo-captain-obvious.png) |
 | bufo-caribou.png | ![bufo-caribou.png](all-the-bufo/bufo-caribou.png) |
 | bufo-carnage.png | ![bufo-carnage.png](all-the-bufo/bufo-carnage.png) |
@@ -547,6 +549,7 @@
 | bufo-has-thread-for-guts.png | ![bufo-has-thread-for-guts.png](all-the-bufo/bufo-has-thread-for-guts.png) |
 | bufo-hasnt-worked-a-full-week-so-far-this-year.png | ![bufo-hasnt-worked-a-full-week-so-far-this-year.png](all-the-bufo/bufo-hasnt-worked-a-full-week-so-far-this-year.png) |
 | bufo-hat.png | ![bufo-hat.png](all-the-bufo/bufo-hat.png) |
+| bufo-hawkeye.png | ![bufo-hawkeye.png](all-the-bufo/bufo-hawkeye.png) |
 | bufo-hazmat.png | ![bufo-hazmat.png](all-the-bufo/bufo-hazmat.png) |
 | bufo-headbang.gif | ![bufo-headbang.gif](all-the-bufo/bufo-headbang.gif) |
 | bufo-headphones.png | ![bufo-headphones.png](all-the-bufo/bufo-headphones.png) |
@@ -582,6 +585,7 @@
 | bufo-huffing.png | ![bufo-huffing.png](all-the-bufo/bufo-huffing.png) |
 | bufo-hug.png | ![bufo-hug.png](all-the-bufo/bufo-hug.png) |
 | bufo-hugs-moo-deng.png | ![bufo-hugs-moo-deng.png](all-the-bufo/bufo-hugs-moo-deng.png) |
+| bufo-hulk.png | ![bufo-hulk.png](all-the-bufo/bufo-hulk.png) |
 | bufo-hype.gif | ![bufo-hype.gif](all-the-bufo/bufo-hype.gif) |
 | bufo-hypno.gif | ![bufo-hypno.gif](all-the-bufo/bufo-hypno.gif) |
 | bufo-i-just-love-it-so-much.png | ![bufo-i-just-love-it-so-much.png](all-the-bufo/bufo-i-just-love-it-so-much.png) |
@@ -606,6 +610,7 @@
 | bufo-investigates.png | ![bufo-investigates.png](all-the-bufo/bufo-investigates.png) |
 | bufo-iphone.png | ![bufo-iphone.png](all-the-bufo/bufo-iphone.png) |
 | bufo-irl.png | ![bufo-irl.png](all-the-bufo/bufo-irl.png) |
+| bufo-iron-man.png | ![bufo-iron-man.png](all-the-bufo/bufo-iron-man.png) |
 | bufo-iron-throne.png | ![bufo-iron-throne.png](all-the-bufo/bufo-iron-throne.png) |
 | bufo-ironside.png | ![bufo-ironside.png](all-the-bufo/bufo-ironside.png) |
 | bufo-is-a-little-worried-but-still-trying-to-be-supportive.png | ![bufo-is-a-little-worried-but-still-trying-to-be-supportive.png](all-the-bufo/bufo-is-a-little-worried-but-still-trying-to-be-supportive.png) |
@@ -1406,6 +1411,7 @@
 | bufo-this2.png | ![bufo-this2.png](all-the-bufo/bufo-this2.png) |
 | bufo-thonk.png | ![bufo-thonk.png](all-the-bufo/bufo-thonk.png) |
 | bufo-thonks-from-the-void.png | ![bufo-thonks-from-the-void.png](all-the-bufo/bufo-thonks-from-the-void.png) |
+| bufo-thor.png | ![bufo-thor.png](all-the-bufo/bufo-thor.png) |
 | bufo-threatens-to-hit-you-with-the-chancla-and-he-means-it.png | ![bufo-threatens-to-hit-you-with-the-chancla-and-he-means-it.png](all-the-bufo/bufo-threatens-to-hit-you-with-the-chancla-and-he-means-it.png) |
 | bufo-threatens-to-thwack-you-with-a-slipper-and-he-means-it.png | ![bufo-threatens-to-thwack-you-with-a-slipper-and-he-means-it.png](all-the-bufo/bufo-threatens-to-thwack-you-with-a-slipper-and-he-means-it.png) |
 | bufo-throws-brick.gif | ![bufo-throws-brick.gif](all-the-bufo/bufo-throws-brick.gif) |
